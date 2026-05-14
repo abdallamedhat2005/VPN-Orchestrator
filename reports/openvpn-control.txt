@@ -1,0 +1,28 @@
+=== server sockets ===
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                            
+UNCONN 0      0         172.31.0.1:1194      0.0.0.0:*    users:(("openvpn",pid=16020,fd=5))
+=== client sockets ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                            
+UNCONN 0      0            0.0.0.0:55333      0.0.0.0:*    users:(("openvpn",pid=16052,fd=3))
+=== tun interfaces ===
+3: tun0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN group default qlen 500
+    link/none 
+    inet 10.210.0.1/24 brd 10.210.0.255 scope global tun0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dabe:93e3:9433:556f/64 scope link stable-privacy proto kernel_ll 
+       valid_lft forever preferred_lft forever
+4: tun0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN group default qlen 500
+    link/none 
+    inet 10.210.0.2/24 brd 10.210.0.255 scope global tun0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::ea3d:4211:3a2c:f8ad/64 scope link stable-privacy proto kernel_ll 
+       valid_lft forever preferred_lft forever
+=== openvpn status ===
+OpenVPN CLIENT LIST
+Updated,2026-04-17 01:09:47
+Common Name,Real Address,Bytes Received,Bytes Sent,Connected Since
+ROUTING TABLE
+Virtual Address,Common Name,Real Address,Last Ref
+GLOBAL STATS
+Max bcast/mcast queue length,0
+END

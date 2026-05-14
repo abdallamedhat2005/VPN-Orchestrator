@@ -1,0 +1,3 @@
+OpenVPN is configured in mode=split
+server pid: 16020
+client pid: 16052

@@ -1,0 +1,30 @@
+# from that folder run
+
+cd /path/to/Routing
+find scripts -type f -name '*.sh' -exec chmod +x {} +
+sudo make deps
+sudo make setup
+sudo make wg-config MODE=split
+sudo make wg-up MODE=split
+sudo make control TUNNEL=wireguard
+sudo make data TUNNEL=wireguard MODE=split
+sudo make capture TUNNEL=wireguard
+
+# OpenVPN
+sudo make wg-down
+sudo make ovpn-config MODE=split
+sudo make ovpn-up MODE=split
+sudo make control TUNNEL=openvpn
+sudo make data TUNNEL=openvpn MODE=split
+sudo make capture TUNNEL=openvpn
+
+# Run
+python3 dashboard/health_dashboard.py
+
+# extras
+sudo ./scripts/break_scenarios.sh wireguard allowedips
+sudo ./scripts/repair_scenarios.sh wireguard allowedips
+sudo make compare
+sudo make report
+sudo make teardown
+

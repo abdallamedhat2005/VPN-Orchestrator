@@ -1,0 +1,53 @@
+2026-04-17 01:09:47 Note: --cipher is not set. OpenVPN versions before 2.5 defaulted to BF-CBC as fallback when cipher negotiation failed in this case. If you need this fallback please add '--data-ciphers-fallback BF-CBC' to your configuration and/or add BF-CBC to --data-ciphers. E.g. --data-ciphers DEFAULT:BF-CBC
+2026-04-17 01:09:47 Note: Kernel support for ovpn-dco missing, disabling data channel offload.
+2026-04-17 01:09:47 OpenVPN 2.7.1 x86_64-pc-linux-gnu [SSL (OpenSSL)] [LZO] [LZ4] [EPOLL] [PKCS11] [MH/PKTINFO] [AEAD] [DCO]
+2026-04-17 01:09:47 library versions: OpenSSL 3.5.2 5 Aug 2025, LZO 2.10
+2026-04-17 01:09:47 DCO version: N/A
+2026-04-17 01:09:47 net_route_v4_best_gw query: dst 0.0.0.0
+2026-04-17 01:09:47 net_route_v4_best_gw result: via 0.0.0.0 dev 
+2026-04-17 01:09:47 Diffie-Hellman initialized with 2048 bit key
+2026-04-17 01:09:47 net_route_v4_best_gw query: dst 0.0.0.0
+2026-04-17 01:09:47 net_route_v4_best_gw result: via 0.0.0.0 dev 
+2026-04-17 01:09:47 net_route_v4_best_gw query: dst 0.0.0.0
+2026-04-17 01:09:47 net_route_v4_best_gw result: via 0.0.0.0 dev 
+2026-04-17 01:09:47 TUN/TAP device tun0 opened
+2026-04-17 01:09:47 tun/tap device [tun0] opened
+2026-04-17 01:09:47 net_iface_mtu_set: mtu 1500 for tun0
+2026-04-17 01:09:47 net_iface_up: set tun0 up
+2026-04-17 01:09:47 net_addr_v4_add: 10.210.0.1/24 dev tun0
+2026-04-17 01:09:47 net_route_v4_add: 192.168.50.0/24 via 10.210.0.2 dev [NULL] table 0 metric -1
+2026-04-17 01:09:47 Socket Buffers: R=[212992->212992] S=[212992->212992]
+2026-04-17 01:09:47 UDPv4 link local (bound): [AF_INET]172.31.0.1:1194
+2026-04-17 01:09:47 UDPv4 link remote: [AF_UNSPEC]
+2026-04-17 01:09:47 UID set to root
+2026-04-17 01:09:47 GID set to root
+2026-04-17 01:09:47 Capabilities retained: CAP_NET_ADMIN
+2026-04-17 01:09:47 MULTI: multi_init called, r=4096 v=4096
+2026-04-17 01:09:47 IFCONFIG POOL IPv4: base=10.210.0.2 size=253
+2026-04-17 01:09:47 MULTI IO: MULTI_IO INIT maxclients=1024 maxevents=1029
+2026-04-17 01:09:47 Initialization Sequence Completed
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 VERIFY OK: depth=1, CN=Easy-RSA CA
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 VERIFY OK: depth=0, CN=client1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_VER=2.7.1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_PLAT=linux
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_TCPNL=1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_MTU=1600
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_NCP=2
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_CIPHERS=AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_PROTO=8094
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_LZO_STUB=1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_COMP_STUB=1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 peer info: IV_COMP_STUBv2=1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 TLS: tls_multi_process: initial untrusted session promoted to trusted
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 Control Channel: TLSv1.3, cipher TLSv1.3 TLS_AES_256_GCM_SHA384, peer certificate: 2048 bits RSA, signature: RSA-SHA256, peer temporary key: 768 bits X25519MLKEM768, peer signing digest/type: rsa_pss_rsae_sha256 RSASSA-PSS, key agreement: X25519MLKEM768
+2026-04-17 01:09:49 udp4:172.31.0.2:55333 [client1] Peer Connection Initiated with [AF_INET]172.31.0.2:55333
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 MULTI_sva: pool returned IPv4=10.210.0.2, IPv6=(Not enabled)
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 Could not access file '/home/mood/Routing/project-mood/output/openvpn/ccd/client1': Permission denied (errno=13)
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 Could not access file '/home/mood/Routing/project-mood/output/openvpn/ccd/DEFAULT': Permission denied (errno=13)
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 MULTI: Learn: 10.210.0.2 -> client1/udp4:172.31.0.2:55333
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 MULTI: primary virtual IP for client1/udp4:172.31.0.2:55333: 10.210.0.2
+2026-04-17 01:09:49 client1/udp4:172.31.0.2:55333 SENT CONTROL [client1]: 'PUSH_REPLY,route 10.10.0.0 255.255.255.0,route-gateway 10.210.0.1,topology subnet,ping 10,ping-restart 60,ifconfig 10.210.0.2 255.255.255.0,peer-id 0,cipher AES-256-GCM,protocol-flags cc-exit tls-ekm dyn-tls-crypt aead-epoch,tun-mtu 1500' (status=1)
+2026-04-17 01:09:51 client1/udp4:172.31.0.2:55333 Data Channel: cipher 'AES-256-GCM', peer-id: 0
+2026-04-17 01:09:51 client1/udp4:172.31.0.2:55333 Timers: ping 10, ping-restart 120
+2026-04-17 01:09:51 client1/udp4:172.31.0.2:55333 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt aead-epoch
